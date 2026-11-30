@@ -1,0 +1,148 @@
+.projects {
+  min-height: 100vh;
+  padding: 80px 8%;
+  background-color: var(--background-color);
+}
+
+.projects-content {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Heading */
+.projects-content > h3 {
+  color: var(--hover-color);
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.projects-content > h1 {
+  color: var(--text-color);
+  font-size: clamp(30px, 5vw, 48px);
+  margin-bottom: 20px;
+}
+
+.projects-description {
+  color: #9ca3af;
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 650px;
+  margin-bottom: 40px;
+}
+
+/* Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Card */
+.project-card {
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--primary-color);
+}
+
+/* Image area */
+.project-image {
+  height: 220px;
+  background: linear-gradient(135deg, #1e3a8a, #111827);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: #60a5fa;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Card content */
+.project-info {
+  padding: 25px;
+}
+
+.project-info h2 {
+  color: white;
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.project-info p {
+  color: #9ca3af;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* Technologies */
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.project-tech span {
+  color: var(--hover-color);
+  background-color: #111827;
+  border: 1px solid #374151;
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* Links */
+.project-links {
+  display: flex;
+  gap: 15px;
+}
+
+.project-links a {
+  text-decoration: none;
+  color: white;
+  background-color: var(--primary-color);
+  padding: 10px 15px;
+  border-radius: 7px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.project-links a:hover {
+  background-color: var(--hover-color);
+  transform: translateY(-2px);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .projects {
+    padding: 50px 5%;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-image {
+    height: 180px;
+  }
+
+  .project-info {
+    padding: 20px;
+  }
+}
