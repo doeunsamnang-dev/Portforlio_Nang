@@ -44,7 +44,7 @@ function Project() {
           {projects.map((project, index) => (
             <div className="project-card" key={index}>
               <div className="project-image">
-                <span>Project {index + 1}</span>
+                <span>PROJECT {index + 1}</span>
               </div>
 
               <div className="project-info">

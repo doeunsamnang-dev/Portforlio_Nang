@@ -4,7 +4,7 @@ function Experience() {
   const experiences = [
     {
       role: "IT Support",
-      company: "Company Name",
+      company: "Golden Gate American School",
       period: "Present",
       description:
         "Providing technical support and troubleshooting computer, software, and network-related issues.",

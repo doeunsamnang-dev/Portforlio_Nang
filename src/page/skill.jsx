@@ -15,7 +15,7 @@ function Skill() {
     },
     {
       title: "Tools & Software",
-      items: ["Git", "GitHub", "VS Code"],
+      items: ["Git", "GitHub", "VS Code", "Claude code", "Chat GPT"],
     },
   ];
 
