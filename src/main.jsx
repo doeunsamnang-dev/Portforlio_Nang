@@ -6,7 +6,7 @@ import "./index.css";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <BrowserRouter basename="/Portfolio_Nang">
+    <BrowserRouter basename="/Portforlio_Nang">
       <App />
     </BrowserRouter>
   </StrictMode>,
